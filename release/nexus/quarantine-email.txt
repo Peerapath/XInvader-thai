@@ -9,7 +9,7 @@ My mod's main file was quarantined by the automated checks and I would like to r
   File      : Thai Translation 1.1.0  (XInvaderThai-1.1.0.zip, 287,997 bytes)
   SHA-256   : 0d710d88377da3c9bca785186a9382ff88a6f146ec6521c8c7f8ff0584e604c1
   VirusTotal: <link, if you scanned it>
-  Source    : <GitHub URL once published>
+  Source    : https://github.com/Peerapath/XInvader-thai (builds the binaries above)
 
 What the mod is
 A Thai translation of X Invader (Unity, Mono). It uses Unity Doorstop, the standard open-source proxy

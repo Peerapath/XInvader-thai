@@ -13,7 +13,7 @@
   ],
   "adult_content": false,
   "requirements": "None. X Invader on Steam (Windows), built against build 16495180.",
-  "source_url": "",
+  "source_url": "https://github.com/Peerapath/XInvader-thai",
   "images": [
     "images/01-main-menu.png",
     "images/02-dialogue.png",
