@@ -1,0 +1,19 @@
+# build output
+bin/
+obj/
+dist/
+__pycache__/
+*.pyc
+*.pdb
+*.log
+# never publish: game text, decompiled game code, saves, raw screenshots
+data/
+decomp/
+backup/
+shots/
+# secrets and local settings
+.env
+.env.*
+apikey
+.claude/settings.local.json
+.claude-9arm.json

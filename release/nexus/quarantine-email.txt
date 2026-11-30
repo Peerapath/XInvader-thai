@@ -1,0 +1,56 @@
+To: support@nexusmods.com   (send from the address on your Nexus account)
+Subject: Quarantined file review request - Thai Translation (X Invader)
+
+Hello,
+
+My mod's main file was quarantined by the automated checks and I would like to request a manual review.
+
+  Mod page  : <mod page URL>
+  File      : Thai Translation 1.1.0  (XInvaderThai-1.1.0.zip, 287,997 bytes)
+  SHA-256   : 0d710d88377da3c9bca785186a9382ff88a6f146ec6521c8c7f8ff0584e604c1
+  VirusTotal: <link, if you scanned it>
+  Source    : <GitHub URL once published>
+
+What the mod is
+A Thai translation of X Invader (Unity, Mono). It uses Unity Doorstop, the standard open-source proxy
+loader also used by BepInEx, to run a small loader that adds 4 hook calls to the game's code in memory.
+No game file is modified, and uninstalling means deleting two files and one folder.
+
+Every file in the archive
+  XInvaderThai/LGPL-2.1.txt                     24,476 B  2fb81136e9474cf3f6d8929f8eaef419be460afe8c9e7372dfbc2411a7a31803
+      text / font / licence file
+  XInvaderThai/LICENSES.txt                      1,759 B  9977c0d59cdb0a000a02345feec0cd26cd28f9fe0f5d6574965bc392b0b645de
+      text / font / licence file
+  XInvaderThai/Mono.Cecil.dll                  338,944 B  6775c851b37ae5d757012a03b8023a6ce1d59d4e4c1567436b49be6a1052a757
+      Mono.Cecil 0.10.4, MIT, one call (StrongNameKeyPair.PublicKey) replaced by null
+  XInvaderThai/OFL.txt                           4,383 B  eb998cc5a685b240cdb46a0b5747e70334c8c57bbd7b1f6b044d75719358df67
+      text / font / licence file
+  XInvaderThai/README-TH.txt                     3,207 B  03b15ca79640bfa43635ddbfd6545eba1d16c0d40e3e56e47cc17badf8fb9573
+      text / font / licence file
+  XInvaderThai/XInvaderThai-e1383a529f4d.ttf    28,480 B  c7d9aeba5264f7d26d7a0ef5afe86a171705a39e75fd9e03ac88d87535abbb34
+      text / font / licence file
+  XInvaderThai/XInvaderThai.Loader.dll          10,752 B  a1d190ae9f3c91c0258debe52c552f42eddf8861de789d839a3bc38d99922f87
+      mod loader (my code): patches Assembly-CSharp in memory with Mono.Cecil
+  XInvaderThai/XInvaderThai.dll                 34,304 B  6d58a559d8cbfb61d6ab4e81f71872602277d275e18fd2ebd916f2ef0d6c0548
+      the mod (my code): Thai language slot, font, text overflow guard
+  XInvaderThai/config.ini                          129 B  d460070e3912b2c46539442786ddefea0383b12de6bda5d82bb310bf26ece942
+      settings (text)
+  XInvaderThai/th.json                         455,923 B  208c9cd580f225dd0b541871f48d9c63a05d0567b77805caf4e486f74caf9b0b
+      Thai text (JSON)
+  doorstop_config.ini                            1,424 B  27c993c8946c406719c6e15631b361341d6e6426a29d935ab8fea1afbe4dc80d
+      Doorstop config: target_assembly=XInvaderThai/XInvaderThai.Loader.dll
+  winhttp.dll                                   26,112 B  93406d0a02e7c164b89828cbfe3b289930a112d2eca50bd4a52e72ece169e6a8
+      Unity Doorstop 4.4.0 x64, unmodified release build, LGPL-2.1, https://github.com/NeighTools/UnityDoorstop
+  XInvaderThai/FILES.txt                       list of the files above with SHA-256
+There are no nested archives and no installers or scripts.
+
+What runs and what it touches
+At game start Doorstop loads XInvaderThai.Loader.dll, which reads the game's Assembly-CSharp.dll, adds the
+hook calls in memory and loads the result. The only files it writes are two log files inside the
+XInvaderThai folder. It makes no network connections, needs no administrator rights, writes no registry
+keys and starts no other processes.
+
+I can send any other details that would help the review.
+
+Thank you,
+PeerapathK

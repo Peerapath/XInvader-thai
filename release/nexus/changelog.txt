@@ -1,0 +1,5 @@
+1.1.0
+- First release on Nexus Mods.
+- All 2,289 strings translated into Thai.
+- Drop-in install: copy the files into the game folder, nothing to run, no game file changed.
+- Thai font with pre-placed vowels and tone marks; long text shrinks to fit its box.

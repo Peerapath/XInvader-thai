@@ -1,0 +1,39 @@
+{
+  "game_domain": "",
+  "suggested_game": "X Invader",
+  "mod_name": "Thai Translation - แปลภาษาไทย",
+  "summary": "แปลเกมเป็นภาษาไทยครบทั้ง 2,289 ข้อความ ทั้งเมนู บทสนทนา อาวุธ แอดออน และสารานุกรม ติดตั้งแค่คัดลอกไฟล์ลงโฟลเดอร์เกม ไม่ต้องรันโปรแกรม ไม่แก้ไฟล์ของเกม | Complete Thai translation, all 2,289 strings: menus, dialogue, weapons, add-ons and the codex. Drop-in install, no installer, no game files changed.",
+  "category": "Miscellaneous",
+  "language": "Thai",
+  "version": "1.1.0",
+  "author": "PeerapathK",
+  "tags": [
+    "Translation",
+    "User Interface"
+  ],
+  "adult_content": false,
+  "requirements": "None. X Invader on Steam (Windows), built against build 16495180.",
+  "source_url": "",
+  "images": [
+    "images/01-main-menu.png",
+    "images/02-dialogue.png",
+    "images/03-addon-select.png",
+    "images/04-security-level.png",
+    "images/05-settings-language.png"
+  ],
+  "header_image": "images/header-1300x372.png",
+  "file_name": "Thai Translation 1.1.0",
+  "file_category": "main",
+  "file_description": "Drop-in Thai translation. Extract into the game folder (next to X Invader.exe), then choose Thai in Settings - LANGUAGE. No game file is changed.",
+  "third_party_content": true,
+  "credits": "Font: XInvaderThai font is a Modified Version of Kanit, Copyright 2020 The Kanit Project Authors (https://github.com/cadsondemak/kanit), SIL Open Font License 1.1. Reduced to Thai letters, mark positions pre-composed, family renamed.\nLoader: Unity Doorstop 4.4.0 by Geoffrey Horsington (ghorsington) and contributors, LGPL 2.1, shipped unmodified (https://github.com/NeighTools/UnityDoorstop).\nMono.Cecil 0.10.4 by Jb Evain, MIT License, with one call changed so it runs on the game's trimmed runtime (https://github.com/jbevain/cecil).\nTranslation: translated with AI (Claude by Anthropic), prepared and tested in game by PeerapathK.\nX Invader is (c) ALLAF GAMES. This is an unofficial fan translation, not affiliated with or endorsed by ALLAF GAMES. No game files are included.",
+  "ai_usage": {
+    "mod_content": "ai-generated",
+    "media": "ai-generated",
+    "confirmed_by_user": true
+  },
+  "permissions": {
+    "preset": "recommended",
+    "earning_donation_points": "not allowed"
+  }
+}

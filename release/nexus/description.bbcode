@@ -1,0 +1,84 @@
+[center][size=5][b]X Invader - แปลภาษาไทย[/b][/size]
+[size=3]X Invader - Thai Translation[/size][/center]
+
+[line]
+
+[size=4][b]ภาษาไทย[/b][/size]
+
+แปลเกม X Invader เป็นภาษาไทยครบทั้ง [b]2,289 ข้อความ[/b] ทั้งเมนู ระบบ บทสนทนาของตัวละครทุกตัว ชื่อและคำอธิบายอาวุธ แอดออน เรลิก แท็ก ระดับความปลอดภัย คำแนะนำหน้าโหลด และสารานุกรม พร้อมฟอนต์ไทยที่วางสระและวรรณยุกต์ถูกตำแหน่ง ข้อความที่ยาวเกินกรอบจะย่อขนาดให้พอดีเอง
+
+[b]ติดตั้ง (ไม่ต้องรันโปรแกรมใด ๆ)[/b]
+[list=1]
+[*]เปิดโฟลเดอร์เกม: Steam > คลิกขวาที่ X Invader > Manage > Browse local files (โฟลเดอร์ที่มีไฟล์ X Invader.exe)
+[*]แตกไฟล์ zip แล้วคัดลอกทุกอย่างข้างในไปวางในโฟลเดอร์นั้น จะได้ winhttp.dll, doorstop_config.ini และโฟลเดอร์ XInvaderThai อยู่ข้าง X Invader.exe
+[*]เข้าเกม > Settings > LANGUAGE กดลูกศรจนเป็น "ภาษาไทย"
+[/list]
+
+[b]ถอนการติดตั้ง[/b]
+ลบ winhttp.dll, doorstop_config.ini และโฟลเดอร์ XInvaderThai ออกจากโฟลเดอร์เกม ไฟล์ของเกมไม่ถูกแก้ไขเลย
+
+[b]เมื่อเกมอัปเดต[/b]
+มอดยังอยู่เพราะไม่ได้แก้ไฟล์เกม ข้อความใหม่ที่ยังไม่มีคำแปลจะแสดงเป็นภาษาเดิมของเกม ถ้าเกมเปลี่ยนโค้ดมากจนมอดทำงานไม่ได้ มอดจะปิดตัวเองและเกมเล่นได้ตามปกติ
+
+[b]ปรับขนาดตัวอักษรไทย[/b]
+แก้ค่า FontScale ในไฟล์ config.ini ในโฟลเดอร์ XInvaderThai (0.5 ถึง 1.5)
+
+[b]มอดทำงานอย่างไร[/b]
+winhttp.dll คือ Unity Doorstop 4.4.0 (โอเพนซอร์ส) ซึ่งเป็นตัวโหลดมอดที่ใช้กันทั่วไปในเกม Unity ตอนเปิดเกมมันจะเรียกตัวโหลดของมอด ซึ่งเพิ่มจุดเรียกมอด 4 จุดเข้าไปในโค้ดเกม[b]ในหน่วยความจำเท่านั้น[/b] ไม่เขียนไฟล์เกม ไม่เชื่อมต่ออินเทอร์เน็ต ไม่แตะ registry และไม่ต้องใช้สิทธิ์แอดมิน
+
+[b]ไฟล์ในมอด[/b]
+[list]
+[*]winhttp.dll, doorstop_config.ini - Unity Doorstop 4.4.0 ไม่ได้ดัดแปลง (LGPL 2.1)
+[*]XInvaderThai.Loader.dll - ตัวโหลดของมอด
+[*]XInvaderThai.dll - ตัวมอด (เปลี่ยนภาษา ฟอนต์ และกันข้อความล้นกรอบ)
+[*]Mono.Cecil.dll - ไลบรารีอ่านโค้ด .NET (MIT) แก้หนึ่งจุดให้ทำงานกับเกมนี้ได้
+[*]th.json - คำแปลภาษาไทย (ไม่มีข้อความต้นฉบับของเกมอยู่ข้างใน)
+[*]XInvaderThai-*.ttf - ฟอนต์ไทยดัดแปลงจาก Kanit (SIL OFL 1.1)
+[*]FILES.txt - รายชื่อไฟล์ทั้งหมดพร้อม SHA-256
+[/list]
+
+[b]เครดิต[/b]
+ฟอนต์ Kanit โดย The Kanit Project Authors (SIL OFL 1.1), Unity Doorstop โดย ghorsington (LGPL 2.1), Mono.Cecil โดย Jb Evain (MIT)
+แปลด้วย AI (Claude) จัดทำและทดสอบในเกมโดย PeerapathK
+X Invader เป็นลิขสิทธิ์ของ ALLAF GAMES มอดนี้เป็นงานแปลของแฟน ไม่ได้เกี่ยวข้องหรือได้รับการรับรองจาก ALLAF GAMES
+
+[line]
+
+[size=4][b]English[/b][/size]
+
+A complete Thai translation of X Invader: [b]all 2,289 strings[/b], covering menus, system text, every character's dialogue, weapon, add-on, relic and tag names and descriptions, security levels, loading tips and the codex. It ships a Thai font with correctly placed vowels and tone marks, and text that would overflow its box is shrunk to fit.
+
+[b]Install (nothing to run)[/b]
+[list=1]
+[*]Open the game folder: Steam > right-click X Invader > Manage > Browse local files (the folder with X Invader.exe).
+[*]Extract the zip and copy everything inside into that folder, so winhttp.dll, doorstop_config.ini and the XInvaderThai folder sit next to X Invader.exe.
+[*]Start the game, open Settings > LANGUAGE and press the arrows until it shows Thai.
+[/list]
+
+[b]Uninstall[/b]
+Delete winhttp.dll, doorstop_config.ini and the XInvaderThai folder. No game file is modified.
+
+[b]Game updates[/b]
+The mod survives updates because it changes no game file. New untranslated lines show in the game's own language. If an update changes the game code too much, the mod switches itself off and the game runs normally.
+
+[b]Thai font size[/b]
+Edit FontScale in the config.ini file in the XInvaderThai folder (0.5 to 1.5).
+
+[b]How it works[/b]
+winhttp.dll is Unity Doorstop 4.4.0, a widely used open-source mod loader for Unity games. At game start it runs the mod's loader, which adds 4 hook calls to the game code [b]in memory only[/b]. It writes no game file, makes no network connection, touches no registry key and needs no administrator rights.
+
+[b]Files[/b]
+[list]
+[*]winhttp.dll, doorstop_config.ini - Unity Doorstop 4.4.0, unmodified (LGPL 2.1)
+[*]XInvaderThai.Loader.dll - the mod's loader
+[*]XInvaderThai.dll - the mod (language slot, font, overflow guard)
+[*]Mono.Cecil.dll - .NET assembly library (MIT), one call changed to run on this game
+[*]th.json - the Thai text (contains none of the game's own text)
+[*]XInvaderThai-*.ttf - Thai font, a modified version of Kanit (SIL OFL 1.1)
+[*]FILES.txt - every file with its SHA-256
+[/list]
+
+[b]Credits[/b]
+Kanit font by The Kanit Project Authors (SIL OFL 1.1), Unity Doorstop by ghorsington (LGPL 2.1), Mono.Cecil by Jb Evain (MIT).
+Translated with AI (Claude), prepared and tested in game by PeerapathK.
+X Invader is (c) ALLAF GAMES. This is an unofficial fan translation, not affiliated with or endorsed by ALLAF GAMES.
