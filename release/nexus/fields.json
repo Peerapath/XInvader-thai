@@ -2,7 +2,7 @@
   "game_domain": "",
   "suggested_game": "X Invader",
   "mod_name": "Thai Translation",
-  "summary": "แปลไทยครบ 2,289 ข้อความ ทั้งเมนู บทสนทนา และไอเทม ติดตั้งแค่วางไฟล์ ไม่แก้ไฟล์เกม | Complete Thai translation, 2,289 strings. Drop-in install, no game files changed.",
+  "summary": "แปลเกมเป็นภาษาไทยทั้งเกม ทั้งเมนู บทสนทนา และไอเทม ติดตั้งแค่วางไฟล์ ไม่แก้ไฟล์เกม | Full Thai translation: menus, dialogue and items. Drop-in install, no game files changed.",
   "category": "Miscellaneous",
   "language": "Thai",
   "version": "1.1.0",
