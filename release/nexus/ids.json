@@ -1,0 +1,9 @@
+{
+  "status": "draft (unpublished), suggested game awaiting admin approval",
+  "game_id": "11312",
+  "mod_scoped_id": "1",
+  "edit_url": "https://www.nexusmods.com/games/11312/mods/1/edit/general",
+  "view_url": "https://www.nexusmods.com/mods/1?game_id=11312",
+  "file": "Thai Translation 1.1.0 (Main, primary)",
+  "note": "API global ids: run nexus_api.py mod <domain> 1 once the game has a domain"
+}
