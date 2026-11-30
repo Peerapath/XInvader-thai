@@ -1,13 +1,13 @@
 # X Invader - Thai Translation / แปลภาษาไทย
 
-มอดแปลเกม [X Invader](https://store.steampowered.com/app/2090760/) เป็นภาษาไทยครบ 2,289 ข้อความ
+มอดแปลเกม [X Invader](https://store.steampowered.com/app/2090760/) เป็นภาษาไทยทั้งเกม
 ติดตั้งแบบวางไฟล์ ไม่ต้องรันโปรแกรม และไม่แก้ไฟล์ของเกม
 
-**ดาวน์โหลดสำหรับผู้เล่น: Nexus Mods** (ลิงก์จะใส่เมื่อหน้ามอดเปิด)
+**ดาวน์โหลดสำหรับผู้เล่น: [Nexus Mods](https://www.nexusmods.com/mods/1?game_id=11312)** (ดาวน์โหลดได้เมื่อ Nexus อนุมัติหน้าเกม X Invader)
 repo นี้เก็บซอร์สโค้ดไว้ให้ตรวจดูหรือ build เอง
 
-A complete Thai translation of X Invader (2,289 strings), drop-in, no game file changed.
-**Players: download it from Nexus Mods** (link coming when the page is live). This repo holds the source.
+A complete Thai translation of X Invader, drop-in, no game file changed.
+**Players: download it from [Nexus Mods](https://www.nexusmods.com/mods/1?game_id=11312)** (downloadable once Nexus approves the X Invader game page). This repo holds the source.
 
 ## How it works
 
